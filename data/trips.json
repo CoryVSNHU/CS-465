@@ -1,0 +1,32 @@
+[
+  {
+    "code": "GALE",
+    "name": "Gale Reef",
+    "length": "4 nights / 5 days",
+    "start": "2023-08-01",
+    "resort": "Gale Reef Resort",
+    "perPerson": "$799",
+    "image": "reef1.jpg",
+    "description": "Gale Reef - Experience colorful coral reefs and crystal-clear waters in this tropical destination."
+  },
+  {
+    "code": "DAWS",
+    "name": "Dawson's Reef",
+    "length": "5 nights / 6 days",
+    "start": "2023-09-15",
+    "resort": "Dawson's Reef Resort",
+    "perPerson": "$899",
+    "image": "reef2.jpg",
+    "description": "Dawson's Reef - Enjoy world-class diving and unforgettable underwater adventures."
+  },
+  {
+    "code": "CLAI",
+    "name": "Claire's Reef",
+    "length": "3 nights / 4 days",
+    "start": "2023-10-20",
+    "resort": "Claire's Reef Resort",
+    "perPerson": "$699",
+    "image": "reef3.jpg",
+    "description": "Claire's Reef - Relax on beautiful beaches while exploring vibrant marine life."
+  }
+]
